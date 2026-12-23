@@ -1,6 +1,5 @@
-# Packaging for ai-remote-computer. `packaging/homebrew/update.sh <version>` rewrites
-# the version, URLs and checksums after a release; the tap publishes this file as
-# Formula/arc.rb.
+# `arc`, the command line front end of ai-remote-computer. `scripts/update-formula.rb`
+# rewrites the version, URLs and checksums from the project's releases.
 class Arc < Formula
   desc "Command line front end (`arc`) for ai-remote-computer"
   homepage "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer"
