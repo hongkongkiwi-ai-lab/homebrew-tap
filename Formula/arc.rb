@@ -3,26 +3,26 @@
 class Arc < Formula
   desc "Command line front end (`arc`) for ai-remote-computer"
   homepage "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer"
-  version "0.2.0"
+  version "0.3.0"
   license all_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.2.0/arc-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "44596773127d2f306ff1fbfb4d71415db3f82b09bab55dd35a1ad47d65585e22"
+      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.3.0/arc-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "41d524c21d68c5235aa4791bc11ace93bce3aeb527773784f5c062e46d6745f1"
     else
-      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.2.0/arc-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f8299a8e39d6cc56faa3301fffcd842f58f30d341ffa70070608398cfa37bc69"
+      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.3.0/arc-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cb5cab0ed40db1461a9c9dda7d718e036d29c0a647d1ba2e720d12b2f0b73866"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.2.0/arc-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6f76974b55335a6b04e09e01295096ab3b41ceea05ce1b754e9d56bb01183cc1"
+      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.3.0/arc-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8bb9b238189d223a6f2ab1d9be90d886c92dff0f3d23985e5cd8b516da3ad05b"
     else
-      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.2.0/arc-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "80d174573d4c2f56ba880635dbe996d4ac25f6d1f09c508ebe35310b5e80b77c"
+      url "https://github.com/hongkongkiwi-ai-lab/ai-remote-computer/releases/download/v0.3.0/arc-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2128e620e1cd0c9fc2a67174e1925ff9637681a08b6e4c60edd93db22a8e0c3e"
     end
   end
 
