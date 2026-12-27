@@ -1,18 +1,34 @@
-# hongkongkiwi-ai-lab tap
+![Homebrew  /  macOS + Linux · The lab tap](.github/readme.svg)
 
-Homebrew tap for the command line tools of [hongkongkiwi-ai-lab](https://github.com/hongkongkiwi-ai-lab). Every formula installs the prebuilt release binary for your platform (macOS Intel or Apple silicon, Linux x86-64 or arm64).
+# Hongkongkiwi AI Lab Homebrew Tap
+
+**Install the lab’s command-line tools on macOS or Linux.** Homebrew selects the prebuilt release for Apple silicon, Intel, Linux ARM64 or Linux x86-64.
+
+[Formulas](#formulas) · [Upgrade](#upgrade) · [Release checks](#keeping-formulas-current)
+
+Try the search router with a local test query.
+
+```sh
+brew install hongkongkiwi-ai-lab/tap/qroute
+qroute test "tokio-rs/axum" --no-llm
+```
 
 ## Formulas
 
-| Formula | Installs | Upstream | Install |
-| --- | --- | --- | --- |
-| [`arc`](Formula/arc.rb) | `arc`, the command line front end of ai-remote-computer | [ai-remote-computer](https://github.com/hongkongkiwi-ai-lab/ai-remote-computer) | `brew install hongkongkiwi-ai-lab/tap/arc` |
-| [`cookie-bridge`](Formula/cookie-bridge.rb) | `cookie-bridge` | [cookie-bridge](https://github.com/hongkongkiwi-ai-lab/cookie-bridge) | `brew install hongkongkiwi-ai-lab/tap/cookie-bridge` |
-| [`pass-the-crumbs`](Formula/pass-the-crumbs.rb) | `crumbs` | [pass-the-crumbs](https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs) | `brew install hongkongkiwi-ai-lab/tap/pass-the-crumbs` |
-| [`qroute`](Formula/qroute.rb) | `qroute` | [ai-browser-search](https://github.com/hongkongkiwi-ai-lab/ai-browser-search) | `brew install hongkongkiwi-ai-lab/tap/qroute` |
-| [`rd-mcp`](Formula/rd-mcp.rb) | `rd-mcp` and `rd-mcp-devices` | [rustdesk-ai-remote](https://github.com/hongkongkiwi-ai-lab/rustdesk-ai-remote) | `brew install hongkongkiwi-ai-lab/tap/rd-mcp` |
+Each install command adds the tap automatically. The first column opens the project guide and the second opens the formula.
 
-Each command taps this repository on first use. To upgrade, run `brew update` and then `brew upgrade <formula>`.
+| Project guide | Command | Install |
+| --- | --- | --- |
+| [Remote desktops for agents](https://github.com/hongkongkiwi-ai-lab/ai-remote-computer) | [`arc`](Formula/arc.rb) | `brew install hongkongkiwi-ai-lab/tap/arc` |
+| [Browser session transfer](https://github.com/hongkongkiwi-ai-lab/cookie-bridge) | [`cookie-bridge`](Formula/cookie-bridge.rb) | `brew install hongkongkiwi-ai-lab/tap/cookie-bridge` |
+| [Source-linked project notes](https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs) | [`crumbs`](Formula/pass-the-crumbs.rb) | `brew install hongkongkiwi-ai-lab/tap/pass-the-crumbs` |
+| [Scoped vault access](https://github.com/hongkongkiwi-ai-lab/password-manager-mcp) | [`password-manager-mcp`](Formula/password-manager-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/password-manager-mcp` |
+| [Local search routing](https://github.com/hongkongkiwi-ai-lab/ai-browser-search) | [`qroute`](Formula/qroute.rb) | `brew install hongkongkiwi-ai-lab/tap/qroute` |
+| [RustDesk gateway and `rd-mcp-devices`](https://github.com/hongkongkiwi-ai-lab/rustdesk-ai-remote) | [`rd-mcp`](Formula/rd-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/rd-mcp` |
+
+## Upgrade
+
+Run `brew update` followed by `brew upgrade <formula>`. Use the formula name at the end of the install command. For example, the command `crumbs` comes from `pass-the-crumbs`.
 
 `arc` is the command line front end of [ai-remote-computer](https://github.com/hongkongkiwi-ai-lab/ai-remote-computer): remote desktops over VNC, macOS Screen Sharing, RDP and RustDesk for AI agents, through MCP and REST. OCR needs `tesseract` and the SSH companion needs `openssh`; both are available from Homebrew if the version on the machine is too old or missing.
 
