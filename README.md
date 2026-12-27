@@ -22,6 +22,8 @@ Each install command adds the tap automatically. The first column opens the proj
 | [Remote desktops for agents](https://github.com/hongkongkiwi-ai-lab/ai-remote-computer) | [`arc`](Formula/arc.rb) | `brew install hongkongkiwi-ai-lab/tap/arc` |
 | [Browser session transfer](https://github.com/hongkongkiwi-ai-lab/cookie-bridge) | [`cookie-bridge`](Formula/cookie-bridge.rb) | `brew install hongkongkiwi-ai-lab/tap/cookie-bridge` |
 | [Source-linked project notes](https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs) | [`crumbs`](Formula/pass-the-crumbs.rb) | `brew install hongkongkiwi-ai-lab/tap/pass-the-crumbs` |
+| [Lumen notes and GitHub vaults](https://github.com/hongkongkiwi-ai-lab/lumen-mcp) | [`lumen-mcp`](Formula/lumen-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/lumen-mcp` |
+| [OpenForm forms and submissions](https://github.com/hongkongkiwi-ai-lab/openform-mcp) | [`openform-mcp`](Formula/openform-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/openform-mcp` |
 | [Scoped vault access](https://github.com/hongkongkiwi-ai-lab/password-manager-mcp) | [`password-manager-mcp`](Formula/password-manager-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/password-manager-mcp` |
 | [Local search routing](https://github.com/hongkongkiwi-ai-lab/ai-browser-search) | [`qroute`](Formula/qroute.rb) | `brew install hongkongkiwi-ai-lab/tap/qroute` |
 | [RustDesk gateway and `rd-mcp-devices`](https://github.com/hongkongkiwi-ai-lab/rustdesk-ai-remote) | [`rd-mcp`](Formula/rd-mcp.rb) | `brew install hongkongkiwi-ai-lab/tap/rd-mcp` |
